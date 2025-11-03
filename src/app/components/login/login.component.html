@@ -1,0 +1,47 @@
+<div class="login-screen">
+  <div class="brand-header">
+    <h1 class="brand-title">
+      <i class="pi pi-shopping-bag brand-icon"></i>
+      Crescent Store
+    </h1>
+    <p class="brand-subtitle">Login to your account</p>
+  </div>
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2 class="login-title">Welcome Back</h2>
+
+      <div class="login-field">
+        <label for="username">Username</label>
+        <input
+          pInputText
+          id="username"
+          placeholder="Enter your username"
+          class="w-full"
+        />
+      </div>
+
+      <div class="login-field">
+        <label for="password">Password</label>
+        <p-password
+          id="password"
+          [toggleMask]="true"
+          feedback="false"
+          placeholder="Enter your password"
+          class="w-full"
+        ></p-password>
+      </div>
+
+      <div class="login-actions">
+        <p-button label="Login" severity="success" class="w-full" />
+      </div>
+
+      <div class="signup-link">
+        <p>
+          Don’t have an account?
+          <a href="#">Sign up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

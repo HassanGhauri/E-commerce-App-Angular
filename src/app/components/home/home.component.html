@@ -1,0 +1,59 @@
+<app-navbar></app-navbar>
+<section class="hero-section">
+  <div class="hero-content">
+    <!-- Left: Text Area -->
+    <div class="hero-text">
+      <h1 class="hero-title">
+        Welcome to <span class="brand">Crescent Store</span>
+      </h1>
+      <p class="hero-description">
+        Discover a wide range of high-quality products at unbeatable prices.
+        Shop confidently with our secure checkout and fast delivery.
+      </p>
+
+      <div class="hero-actions">
+        <p-button
+          label="Shop Now"
+          icon="pi pi-shopping-cart"
+          severity="success"
+          class="hero-btn"
+        ></p-button>
+        <p-button
+          label="Learn More"
+          severity="secondary"
+          class="hero-btn-secondary"
+        ></p-button>
+      </div>
+    </div>
+
+    <!-- Right: Fade Carousel with Arrows & Dots -->
+    <div class="hero-carousel">
+      <div class="carousel-container">
+        <img
+          *ngFor="let ad of ads_data; let i = index"
+          [src]="ad.img_url"
+          [class.active]="i === activeIndex"
+          alt="Ad Image"
+          class="fade-image"
+        />
+
+        <!-- Navigation Arrows -->
+        <button class="nav-arrow left" (click)="prevImage()">
+          <i class="pi pi-chevron-left"></i>
+        </button>
+        <button class="nav-arrow right" (click)="nextImage()">
+          <i class="pi pi-chevron-right"></i>
+        </button>
+
+        <!-- Indicator Dots -->
+        <div class="carousel-dots">
+          <span
+            *ngFor="let ad of ads_data; let i = index"
+            (click)="goToImage(i)"
+            [class.active]="i === activeIndex"
+          ></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
